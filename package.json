@@ -1,0 +1,12 @@
+{
+  "name": "mrnn-memory-tests",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "scripts": {
+    "test": "node --test tests/memory.test.mjs",
+    "reproduce": "node tests/reproduce-memory.mjs"
+  }
+}
